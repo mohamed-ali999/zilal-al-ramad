@@ -3840,7 +3840,10 @@ void main() {
   .aa-top { transform: scale(.9); transform-origin: top right; }
   .aa-btn { font-size: 13px; }
   .aa-zone { padding-bottom: 10px; }
-  .aa-boss { transform: scale(.92); transform-origin: top left; }
+  /* the boss plate moves out from under the action buttons on a phone */
+  .aa-boss { left: 18px; transform: none; width: min(44%, 380px); bottom: 14px; }
+  .aa-boss-name { text-align: right; font-size: 11px; }
+  .aa-help { opacity: .55; }
 }
 `;function pa(s){let A=document.createElement("style");A.textContent=Mb,document.head.appendChild(A);let i=document.createElement("div");i.className="aa-root",i.innerHTML=`
       <canvas class="aa-canvas"></canvas>
